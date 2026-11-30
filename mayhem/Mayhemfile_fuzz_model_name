@@ -1,0 +1,9 @@
+project: savantenvs/nwipe
+target: fuzz_model_name
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_model_name/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_model_name
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/nwipe
+target: fuzz_hpa_dco
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_hpa_dco/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_hpa_dco
+    libfuzzer: true
+    timeout: 5
